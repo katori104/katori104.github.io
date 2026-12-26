@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="svBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141322"/>
+      <stop offset="100%" stop-color="#221230"/>
+    </linearGradient>
+    <linearGradient id="svRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a6d"/>
+      <stop offset="50%" stop-color="#05d9e8"/>
+      <stop offset="100%" stop-color="#ffe600"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% outer margin kept clear inside 128x128 frame -->
+  <circle cx="64" cy="64" r="50" fill="url(#svBg)"/>
+  <circle cx="61" cy="64" r="46" fill="none" stroke="#05d9e8" stroke-width="3.5" opacity="0.85"/>
+  <circle cx="67" cy="64" r="46" fill="none" stroke="#ff2a6d" stroke-width="3.5" opacity="0.85"/>
+  <circle cx="64" cy="64" r="46" fill="none" stroke="url(#svRing)" stroke-width="2.5"/>
+  <!-- Chromatic Spider Emblem -->
+  <g transform="translate(-2.5, 0)" fill="#05d9e8" opacity="0.85">
+    <ellipse cx="64" cy="56" rx="7" ry="9"/>
+    <ellipse cx="64" cy="72" rx="10" ry="13"/>
+    <path d="M57 54 L41 37 L35 45 M56 61 L35 58 L32 68 M55 68 L36 77 L38 89 M57 76 L45 92 L50 100
+             M71 54 L87 37 L93 45 M72 61 L93 58 L96 68 M73 68 L92 77 L90 89 M71 76 L83 92 L78 100"
+          fill="none" stroke="#05d9e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(2.5, 0)" fill="#ff2a6d" opacity="0.85">
+    <ellipse cx="64" cy="56" rx="7" ry="9"/>
+    <ellipse cx="64" cy="72" rx="10" ry="13"/>
+    <path d="M57 54 L41 37 L35 45 M56 61 L35 58 L32 68 M55 68 L36 77 L38 89 M57 76 L45 92 L50 100
+             M71 54 L87 37 L93 45 M72 61 L93 58 L96 68 M73 68 L92 77 L90 89 M71 76 L83 92 L78 100"
+          fill="none" stroke="#ff2a6d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#ffffff">
+    <ellipse cx="64" cy="56" rx="6.5" ry="8.5"/>
+    <ellipse cx="64" cy="72" rx="9.5" ry="12.5"/>
+    <path d="M57 54 L41 37 L35 45 M56 61 L35 58 L32 68 M55 68 L36 77 L38 89 M57 76 L45 92 L50 100
+             M71 54 L87 37 L93 45 M72 61 L93 58 L96 68 M73 68 L92 77 L90 89 M71 76 L83 92 L78 100"
+          fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+public/
+resources/_gen/
+.hugo_build.lock
+hugo-master.zip
+nội dung/
+.DS_Store
+Thumbs.db

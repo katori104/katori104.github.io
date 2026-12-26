@@ -1,0 +1,35 @@
+baseURL = "https://katori104.github.io/"
+defaultContentLanguage = "en"
+title = "Spider-Verse Blog"
+theme = "hugo-theme-reimu"
+
+[languages]
+  [languages.en]
+    locale = "en"
+    label = "English"
+    weight = 1
+
+hasCJKLanguage = false
+enableEmoji = true
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    guessSyntax = true
+    noClasses = false
+  [markup.tableOfContents]
+    endLevel = 4
+    ordered = false
+    startLevel = 2

@@ -1,0 +1,487 @@
+########################################
+# Spider-Verse Edition — Hugo Theme Reimu Config
+########################################
+
+menu:
+  - name: home
+    url: ""
+    icon: "images/spider-logo.svg"
+  - name: writeups
+    url: "writeups"
+    icon: "images/spider-logo.svg"
+  - name: projects
+    url: "projects"
+    icon: "images/spider-logo.svg"
+  - name: about
+    url: "about"
+    icon: "images/spider-logo.svg"
+  - name: cv
+    url: "cv"
+    icon: "images/spider-logo.svg"
+
+friends:
+  shuffle: false
+
+mainSections: ["posts", "writeups", "projects"]
+yearFormat: "2006"
+monthFormat: "2006-01"
+dateFormat: "2006-01-02"
+timeFormat: "2006-01-02 15:04:05"
+
+author: "Le Duc Anh (katori)"
+email: leducanh.10042006@gmail.com
+description: "Blue Team / SOC · Information Security"
+
+subtitle:
+  typing:
+    enable: true
+    strings:
+      - "Cybersecurity · Blue Team · SOC Operations"
+      - "CTF Writeups & KMA Security Projects"
+      - "Anyone can wear the mask."
+    typeSpeed: 80
+    backSpeed: 40
+    backDelay: 2200
+    startDelay: 300
+    loop: true
+    shuffle: false
+    showCursor: true
+    cursorChar: "_"
+    smartBackspace: true
+  text: "Cybersecurity · Blue Team · SOC Operations"
+
+# Global Hero Banner (1920x1080 WebP)
+# Other ready options in static/images/covers/:
+#   images/covers/01-spider-punk-collage.webp
+#   images/covers/02-gwen-sunset-city.webp
+#   images/covers/03-miles-gwen-dusk-city.webp
+#   images/covers/08-spider-glitch-emblem.webp
+banner: "images/banner.webp"
+
+banner_srcset:
+  enable: true
+  srcset:
+    - src: "images/banner-800w.webp"
+      media: "(max-width: 799px)"
+    - src: "images/banner.webp"
+      media: "(min-width: 800px)"
+
+# Avatar inside static/avatar/
+# Ready options: avatar.webp (glitch emblem), avatar-gwen.webp, avatar-miles.webp
+avatar: "avatar.webp"
+
+cover:
+toc: true
+
+open_graph:
+  enable: true
+  options: {}
+
+excerpt_link: Read More
+
+copyright:
+
+footer:
+  since: 2026
+  powered: true
+  count: true
+  busuanzi: true
+  icon:
+    url: "../images/spider-logo.svg"
+    rotate: true
+    mask: false
+
+sidebar:
+  position: left
+  menu: true
+  article:
+    show_common: true
+
+social:
+  email: mailto:leducanh.10042006@gmail.com
+  github: https://github.com/katori104
+  hackmd: https://hackmd.io/@katori104
+  facebook: https://www.facebook.com/katori410/
+  instagram: https://www.instagram.com/katori_104/
+  # twitter: https://x.com/your-username
+  # linkedin: https://www.linkedin.com/in/your-username
+
+widgets:
+  - category
+  - tag
+  - tagcloud
+  - recent_posts
+
+category_limits: 10
+tag_limits: 10
+recent_posts_limits: 5
+tagcloud_limits: 20
+
+only_show_capsule_in_index: false
+uppercase_capsule: true
+show_update_time: false
+
+summary:
+  enable: false
+  style: "subtitle"
+
+rss:
+  limit: 10
+  showFullContent: false
+  showCopyright: false
+
+sort_order:
+  taxonomy:
+    category: date-reverse
+    tag: date-reverse
+  archive: date-reverse
+  home: default
+
+paginate:
+  archive: 15
+  post: 10
+
+########################################
+# CSS & Typography
+########################################
+
+layout:
+  max_width: 1350px
+
+triangle_badge:
+  enable: false
+  icon: github
+  link: https://github.com/katori104
+
+anchor_icon:
+
+reimu_cursor:
+  enable: true
+  cursor:
+    default: ../images/cursor/spider-default.svg
+    pointer: ../images/cursor/spider-pointer.svg
+    text: ../images/cursor/spider-text.svg
+
+icon_font: 4552607_q6arz11dnbh
+
+custom_font:
+  enable: false
+  article:
+  code:
+
+font:
+  enable: true
+  article:
+    - Space Grotesk
+    - Mulish
+  code:
+    - JetBrains Mono
+
+local_font:
+  article:
+    - "-apple-system"
+    - "Segoe UI"
+    - Roboto
+    - sans-serif
+  code:
+    - "JetBrains Mono"
+    - Consolas
+    - monospace
+
+dark_mode:
+  button: true
+  type: true
+
+########################################
+# Analytics & Markdown Display
+########################################
+
+baidu_analytics: false
+google_analytics: false
+clarity: false
+
+mermaid:
+  zoom: true
+
+code_block:
+  expand: true
+
+clipboard:
+  success:
+    en: Copied to clipboard!
+  fail:
+    en: Copy failed!
+  copyright:
+    enable: false
+    count: 50
+    license_type: by-nc-sa
+
+math:
+  katex:
+    enable: true
+  mathjax:
+    enable: false
+
+anchor:
+  explicit:
+    enable: false
+    marker: "{#anchor-"
+    prefix: "anchor-"
+  auto:
+    enable: false
+    length: 60
+
+########################################
+# Comments & Search (enable when ready)
+########################################
+
+comment:
+  title:
+    en: Leave a comment
+  default: giscus
+
+valine:
+  enable: false
+waline:
+  enable: false
+twikoo:
+  enable: false
+gitalk:
+  enable: false
+giscus:
+  enable: false
+  repo:
+  repoId:
+  category:
+  categoryId:
+  mapping: pathname
+  strict: 0
+  reactionsEnabled: 1
+  emitMetadata: 0
+  inputPosition: bottom
+  theme:
+    light: light
+    dark: dark_tritanopia
+disqus:
+  enable: false
+utterances:
+  enable: false
+beaudar:
+  enable: false
+
+algolia_search:
+  enable: false
+
+########################################
+# Animation & Spider-Verse Effects
+########################################
+
+preloader:
+  enable: true
+  text:
+    en: "Opening Portal to Earth-1610..."
+  icon: "images/spider-logo.svg"
+  rotate: true
+
+animation:
+  enable: true
+  options:
+    header:
+      title: slide-up
+      subTitle: slide-down
+    home:
+      post: fade-up
+      widget: fade-up
+      sidebar: fade-up
+    article:
+      whole: fade-up
+      date: zoom-in
+      category: zoom-in
+      tag: zoom-in
+      comment: zoom-in
+      reading: zoom-in
+      nav: fade-up
+    archive:
+      whole: fade-up
+      tag: zoom-in
+      category: zoom-in
+      section: fade-up
+      nav: fade-up
+
+# Disabled heavy particle fireworks in favor of a subtle click ripple
+firework:
+  enable: false
+  disable_on_mobile: false
+  options:
+    excludeElements: ["a", "button"]
+    particles:
+      - shape: circle
+        move: ["emit"]
+        easing: easeOutExpo
+        colors: ["#ff2a6d", "#05d9e8", "#ffe600", "#ff5cb8"]
+        number: 18
+        duration: [900, 1400]
+        shapeOptions:
+          radius: [10, 22]
+          alpha: [0.45, 0.75]
+      - shape: circle
+        move: ["diffuse"]
+        easing: easeOutExpo
+        colors: ["#05d9e8", "#ff2a6d"]
+        number: 2
+        duration: [900, 1400]
+        shapeOptions:
+          radius: 22
+          alpha: [0.35, 0.65]
+          lineWidth: 5
+
+########################################
+# Extended Features & Custom Injectors
+########################################
+
+article_copyright:
+  enable: false
+  content:
+    author: true
+    link: true
+    title: false
+    date: false
+    updated: false
+    license: true
+    license_type: by-nc-sa
+
+top:
+  enable: true
+  position: right
+  icon:
+    url: "../images/spider-logo.svg"
+    rotate: true
+    mask: false
+
+outdate:
+  enable: false
+  daysAgo: 180
+  message:
+    en: This article was last updated on {time}.
+
+icp:
+  icpnumber:
+  beian:
+  recordcode:
+moe_icp:
+  icpnumber:
+
+sponsor:
+  enable: false
+  tip:
+    en: Buy me a coffee
+  icon:
+    url: "../images/spider-logo.svg"
+    rotate: true
+    mask: false
+  qr: []
+
+share: []
+
+home_categories:
+  enable: false
+  content: []
+
+injector:
+  head_begin:
+  head_end: |-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/spiderverse.css">
+  body_begin:
+  body_end: |-
+    <script src="/js/spiderverse.js" defer></script>
+  sidebar_begin:
+  sidebar_end:
+
+pjax:
+  enable: false
+quicklink:
+  enable: false
+service_worker:
+  enable: false
+live2d:
+  enable: false
+live2d_widgets:
+  enable: false
+pace:
+  enable: true
+
+player:
+  disable_on_mobile: false
+  position: before_sidebar
+  aplayer:
+    enable: false
+    options:
+      audio: []
+      fixed: true
+  meting:
+    enable: false
+
+pangu:
+  enable: false
+material_theme:
+  enable: false
+
+########################################
+# Spider-Verse All-Verse Squad Color Tokens
+########################################
+
+internal_theme:
+  light:
+    --red-0: '#e6195d'
+    --red-1: '#ff2a6d'
+    --red-2: '#ff5c8f'
+    --red-3: '#ff99b8'
+    --red-4: '#ffc7d9'
+    --red-5: '#ffe6ef'
+    --red-5-5: '#fff0f5'
+    --red-6: '#fff6f9'
+    --color-red-6-shadow: 'rgba(255, 42, 109, 0.55)'
+    --color-red-3-shadow: 'rgba(5, 217, 232, 0.35)'
+
+    --highlight-nav: "#f4f6fb"
+    --highlight-scrollbar: "#c7d0e2"
+    --highlight-background: "#fafbfe"
+    --highlight-selection: "#ff2a6d28"
+    --highlight-foreground: "#1a1c2c"
+    --highlight-comment: "#6c7693"
+    --highlight-red: "#e6195d"
+    --highlight-orange: "#e67e22"
+    --highlight-green: "#00a896"
+    --highlight-aqua: "#0099cc"
+    --highlight-blue: "#2962ff"
+    --highlight-purple: "#8e44ad"
+    --highlight-deletion: "#c0392b"
+    --highlight-deletion-bg: "#ffeef2"
+    --highlight-addition: "#008f7a"
+    --highlight-addition-bg: "#e9fbf7"
+
+  dark:
+    --red-4: 'rgba(255, 42, 109, 0.55)'
+    --red-5: 'rgba(5, 217, 232, 0.16)'
+    --red-5-5: 'rgba(255, 42, 109, 0.09)'
+    --red-6: 'rgba(5, 217, 232, 0.24)'
+
+    --highlight-nav: "#161829"
+    --highlight-scrollbar: "#313654"
+    --highlight-background: "#101220"
+    --highlight-selection: "#ff2a6d44"
+    --highlight-foreground: "#eef1ff"
+    --highlight-comment: "#7d88ad"
+    --highlight-red: "#ff2a6d"
+    --highlight-orange: "#ffb81c"
+    --highlight-green: "#00f5d4"
+    --highlight-aqua: "#05d9e8"
+    --highlight-blue: "#56a8ff"
+    --highlight-purple: "#d896ff"
+    --highlight-deletion: "#ff5c8f"
+    --highlight-deletion-bg: "#3b1024"
+    --highlight-addition: "#00f5d4"
+    --highlight-addition-bg: "#0b2e33"

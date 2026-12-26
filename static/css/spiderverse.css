@@ -1,0 +1,282 @@
+/* ==========================================================================
+   Spider-Verse Edition Override for hugo-theme-reimu
+   Palette aligned with Antigravity spiderverse-theme-studio (All-Verse Squad)
+   ========================================================================== */
+
+:root {
+  --sv-primary: #ff2a6d;
+  --sv-secondary: #05d9e8;
+  --sv-highlight: #ffe600;
+  --sv-ink: #0d0e18;
+  --sv-card: rgba(255, 255, 255, 0.94);
+  --sv-border-comic: #181a2c;
+  --sv-halftone-dot: rgba(255, 42, 109, 0.08);
+  --sv-halftone-dot-2: rgba(5, 217, 232, 0.08);
+}
+
+[data-theme="dark"]:root {
+  --sv-ink: #0b0d17;
+  --sv-card: rgba(18, 21, 36, 0.88);
+  --sv-border-comic: rgba(5, 217, 232, 0.32);
+  --sv-halftone-dot: rgba(255, 42, 109, 0.12);
+  --sv-halftone-dot-2: rgba(5, 217, 232, 0.1);
+
+  --color-background: #0b0d17;
+  --color-wrap: rgba(18, 21, 36, 0.9);
+  --color-header-background: rgba(11, 13, 23, 0.78);
+  --color-footer-background: #0b0d17;
+  --color-mobile-nav-background: #101324;
+  --color-default: #dce2ff;
+  --color-archive-year: #f7f8ff;
+  --color-border: rgba(5, 217, 232, 0.35);
+  --color-link: #ff3b7a;
+  --color-h2-border: rgba(5, 217, 232, 0.22);
+  --color-h2-after: #05d9e8;
+  --grey-9: #9aa4c8;
+  --shadow-card: 0 8px 28px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(5, 217, 232, 0.16);
+  --shadow-card-hover: -4px 4px 0 var(--sv-secondary), 4px -4px 0 var(--sv-primary), 0 14px 36px rgba(0, 0, 0, 0.6);
+}
+
+/* 1. Comic Halftone Backdrop */
+body,
+#wrap {
+  background-color: var(--color-background) !important;
+  background-image:
+    radial-gradient(var(--sv-halftone-dot) 1.25px, transparent 1.25px),
+    radial-gradient(var(--sv-halftone-dot-2) 1.25px, transparent 1.25px);
+  background-size: 22px 22px;
+  background-position: 0 0, 11px 11px;
+}
+
+/* 2. Keep Spider-Verse artwork vibrant in Dark Mode (override Reimu's 70% dim) */
+[data-theme="dark"] img {
+  filter: brightness(96%) saturate(1.08) !important;
+}
+
+[data-theme="dark"] img.lazyloaded {
+  animation: none !important;
+  opacity: 1 !important;
+}
+
+/* 3. Frosted Comic Navbar */
+#header-nav {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 2px solid rgba(255, 42, 109, 0.35);
+}
+
+[data-theme="dark"] #header-nav:hover {
+  background: rgba(14, 17, 31, 0.92);
+}
+
+.main-nav-icon img,
+.sidebar-menu-icon img {
+  width: 20px;
+  height: 20px !important;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.main-nav-link-wrap:hover .main-nav-icon img,
+.sidebar-menu-link-wrap:hover .sidebar-menu-icon img {
+  transform: rotate(90deg) scale(1.12);
+}
+
+/* 4. Hero Banner + Chromatic Spider-Verse Title */
+#header {
+  min-height: 430px;
+}
+
+#header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(255, 42, 109, 0.22), transparent 52%),
+    radial-gradient(circle at 80% 30%, rgba(5, 217, 232, 0.2), transparent 50%),
+    linear-gradient(to bottom, rgba(11, 13, 23, 0.25) 0%, rgba(11, 13, 23, 0.55) 100%);
+}
+
+#logo {
+  font-family: "Bangers", "Space Grotesk", sans-serif !important;
+  font-size: clamp(40px, 5.2vw, 64px) !important;
+  letter-spacing: 3.5px !important;
+  color: #ffffff !important;
+  text-shadow:
+    -3px 0 0 var(--sv-secondary),
+     3px 0 0 var(--sv-primary),
+     0 6px 22px rgba(0, 0, 0, 0.85) !important;
+}
+
+#subtitle {
+  display: inline-block !important;
+  width: auto !important;
+  max-width: 85%;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(11, 13, 23, 0.62);
+  border: 1px solid rgba(5, 217, 232, 0.45);
+  backdrop-filter: blur(8px);
+  color: #f7f8ff !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.8px !important;
+  box-shadow: 0 0 18px rgba(5, 217, 232, 0.22);
+}
+
+/* 5. Comic-Framed Post Cards with Chromatic Hover */
+.post-wrap {
+  border: 1.5px solid var(--sv-border-comic);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+
+.post-wrapper:hover .post-wrap {
+  border-color: var(--sv-primary);
+  box-shadow:
+    -4px 4px 0 var(--sv-secondary),
+     4px -4px 0 var(--sv-primary),
+     0 16px 36px rgba(0, 0, 0, 0.45) !important;
+}
+
+.post-title {
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.post-wrapper:hover .post-title {
+  color: var(--sv-secondary) !important;
+}
+
+/* 6. Sidebar Profile & Widgets */
+.sidebar-wrap,
+.widget-wrap,
+.article-inner,
+.archives-outer-wrap {
+  border: 1.5px solid var(--sv-border-comic);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.sidebar-author img {
+  border: 3px solid var(--sv-primary) !important;
+  box-shadow:
+    -3px 0 12px rgba(5, 217, 232, 0.65),
+     3px 0 12px rgba(255, 42, 109, 0.65) !important;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.sidebar-author img:hover {
+  transform: scale(1.06) rotate(-3deg);
+  box-shadow:
+    -4px 0 18px rgba(5, 217, 232, 0.9),
+     4px 0 18px rgba(255, 42, 109, 0.9) !important;
+}
+
+.sidebar-author-name {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-menu-link-wrap.link-active {
+  background: linear-gradient(135deg, var(--sv-primary), #c9185a) !important;
+  box-shadow: -3px 3px 0 var(--sv-secondary), 0 0 16px rgba(255, 42, 109, 0.45) !important;
+}
+
+.sidebar-menu-link-wrap:hover {
+  border-color: var(--sv-secondary);
+}
+
+/* 7. Back-to-top & Preloader Spider Emblem Polish */
+.sidebar-top {
+  border: 2px solid var(--sv-secondary);
+  box-shadow: 0 0 16px rgba(5, 217, 232, 0.35), 0 0 8px rgba(255, 42, 109, 0.35) !important;
+}
+
+#loader .loading-bg {
+  background: #0b0d17 !important;
+}
+
+#loader .loading-word {
+  color: #f7f8ff !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: -2px 0 0 var(--sv-secondary), 2px 0 0 var(--sv-primary);
+}
+
+/* 8. Footer Animated Neon Divider */
+.footer-line {
+  opacity: 0.55 !important;
+  background: linear-gradient(
+    90deg,
+    var(--sv-primary) 0%,
+    var(--sv-secondary) 50%,
+    var(--sv-highlight) 100%
+  ) !important;
+  height: 3px !important;
+  filter: drop-shadow(0 0 6px var(--sv-primary)) !important;
+}
+
+/* 9. Article Typography & Inline Code */
+.article-entry code:not(pre code) {
+  background: rgba(255, 42, 109, 0.14);
+  color: var(--sv-primary);
+  border: 1px solid rgba(255, 42, 109, 0.28);
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+
+[data-theme="dark"] .article-entry code:not(pre code) {
+  color: #5ef2ff;
+  background: rgba(5, 217, 232, 0.14);
+  border-color: rgba(5, 217, 232, 0.3);
+}
+
+/* 10. Spider-Verse Custom Cursor Hotspots */
+:root,
+[data-theme="dark"]:root {
+  --cursor-default: url("/images/cursor/spider-default.svg") 3 2, auto;
+  --cursor-pointer: url("/images/cursor/spider-pointer.svg") 10 3, pointer;
+  --cursor-text: url("/images/cursor/spider-text.svg") 16 16, text;
+}
+
+/* 11. Custom Social Icons (HackMD SVG + Dark Mode Contrast Polish) */
+.sidebar-social-icon.icon-hackmd {
+  color: #3367d6;
+}
+
+[data-theme="dark"] .sidebar-social-icon.icon-hackmd {
+  color: var(--sv-secondary);
+}
+
+[data-theme="dark"] .sidebar-social-icon.icon-facebook {
+  color: #58a6ff;
+}
+
+.sidebar-social-icon.icon-hackmd::before {
+  content: "";
+  display: inline-block;
+  width: 21px;
+  height: 21px;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5zm2.2 1.8v10.4h2.2V11l2.4 3.2 2.4-3.2v6.2h2.2V6.8h-2.2l-2.4 3.3-2.4-3.3H5.2zm11.2 0v6.2h-1.8l2.9 4.2 2.9-4.2h-1.8V6.8h-2.2z'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5zm2.2 1.8v10.4h2.2V11l2.4 3.2 2.4-3.2v6.2h2.2V6.8h-2.2l-2.4 3.3-2.4-3.3H5.2zm11.2 0v6.2h-1.8l2.9 4.2 2.9-4.2h-1.8V6.8h-2.2z'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+/* Custom Neon Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--sv-primary), var(--sv-secondary));
+  border-radius: 999px;
+}

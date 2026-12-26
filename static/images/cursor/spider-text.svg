@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Cyan glitch I-beam -->
+  <path d="M10 4 H20 M15 4 V28 M10 28 H20" transform="translate(-1.6, 0)"
+        fill="none" stroke="#05d9e8" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Magenta glitch I-beam -->
+  <path d="M10 4 H20 M15 4 V28 M10 28 H20" transform="translate(1.6, 0)"
+        fill="none" stroke="#ff2a6d" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Crisp center ink + white I-beam -->
+  <path d="M11 4 H21 M16 4 V28 M11 28 H21"
+        fill="none" stroke="#0d0e18" stroke-width="4" stroke-linecap="round"/>
+  <path d="M11 4 H21 M16 4 V28 M11 28 H21"
+        fill="none" stroke="#ffe600" stroke-width="2" stroke-linecap="round"/>
+</svg>
