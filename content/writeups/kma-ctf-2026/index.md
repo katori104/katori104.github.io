@@ -3,6 +3,8 @@ title: "KMA CTF 2026 — Writeup"
 date: 2026-09-03T18:00:00+07:00
 categories: ["CTF Writeups"]
 tags: ["CTF", "Digital Forensics"]
+cover: "images/posts_cover/kma-ctf-2026.webp"
+banner: "images/posts_cover/kma-ctf-2026.webp"
 description: "1.CCTV/forensics KMA-NVR-X7 went dark during a brief Lab B blackout. Use the recovered evidence to prove what survived the reset. Evidence server: 14.225.212.124:8001 Flag..."
 ---
 
